@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sahithya | Data Science Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+/* BACKGROUND */
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(-45deg,#0b1d3a,#132c55,#081529,#0e1f3f);
+background-size:400% 400%;
+animation:gradientBG 12s ease infinite;
+color:white;
+overflow-x:hidden;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* CURSOR */
+
+.cursor{
+width:8px;
+height:8px;
+background:#00c6ff;
+border-radius:50%;
+position:fixed;
+pointer-events:none;
+z-index:9999;
+}
+
+.cursor-outline{
+width:40px;
+height:40px;
+border:2px solid #00c6ff;
+border-radius:50%;
+position:fixed;
+pointer-events:none;
+z-index:9998;
+}
+
+/* SCROLL BAR */
+
+#scroll-bar{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:#00c6ff;
+width:0%;
+z-index:9999;
+}
+
+/* NAVBAR */
+
+header{
+backdrop-filter:blur(10px);
+background:#081529;
+}
+
+.nav-link{
+color:white !important;
+position:relative;
+font-weight:500;
+}
+
+.nav-link::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+left:0;
+bottom:0;
+background:white;
+transition:.3s;
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+/* HERO */
+
+.hero-title{
+font-size:48px;
+font-weight:700;
+}
+
+.typing{
+font-size:26px;
+color:#00c6ff;
+font-weight:600;
+}
+
+/* PROFILE IMAGE */
+
+.profile-img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:4px solid rgba(255,255,255,0.8);
+box-shadow:0 25px 50px rgba(0,0,0,0.35);
+transition:.4s;
+}
+
+.profile-img:hover{
+transform:scale(1.08);
+box-shadow:0 40px 80px rgba(0,0,0,0.5);
+}
+
+/* CARDS */
+
+.card{
+border-radius:15px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.2);
+transition:.4s;
+color:white;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 60px rgba(0,0,0,.35);
+}
+
+.card img{
+height:200px;
+object-fit:cover;
+border-top-left-radius:15px;
+border-top-right-radius:15px;
+}
+
+/* SKILLS */
+
+.skill-card{
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:12px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* CONTACT */
+
+.contact-box{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+}
+
+/* FOOTER */
+
+footer{
+background:#050d1f;
+}
+
+footer a:hover{
+color:#00c6ff !important;
+transform:scale(1.2);
+transition:.3s;
+}
+
+section{
+padding:80px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-outline"></div>
+<div id="scroll-bar"></div>
+
+<header class="p-3 sticky-top shadow">
+
+<div class="container d-flex justify-content-between align-items-center">
+
+<h4>Sahithya Portfolio</h4>
+
+<ul class="nav">
+
+<li><a href="#home" class="nav-link">Home</a></li>
+<li><a href="#about" class="nav-link">About</a></li>
+<li><a href="#projects" class="nav-link">Projects</a></li>
+<li><a href="#skills" class="nav-link">Skills</a></li>
+<li><a href="#contact" class="nav-link">Contact</a></li>
+
+<li class="ms-3">
+<a href="MyResume.pdf" download="Sahithya_Resume.pdf" class="btn btn-warning">
+<i class="bi bi-download"></i> Resume
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</header>
+
+<section id="home">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6" data-aos="fade-right">
+
+<h1 class="hero-title">Hi, I'm Sahithya</h1>
+
+<h4 class="typing"></h4>
+
+<p class="mt-3 fs-5">
+Passionate about Data Science, Machine Learning and Web Development.
+I enjoy building data-driven solutions and discovering insights from data.
+</p>
+
+<a href="#projects" class="btn btn-primary me-2">View Projects</a>
+<a href="#contact" class="btn btn-outline-light">Contact</a>
+
+</div>
+
+<div class="col-lg-6 text-center" data-aos="fade-left">
+
+<img src="sahithya photograph.jpeg" class="profile-img img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container text-center">
+
+<h2 class="mb-4">About Me</h2>
+
+<p class="fs-5">
+Hello! I'm <strong>Dhanthuluri Sri Laxmi Sahithya</strong>, a Computer Science graduate specializing in Data Science.
+I enjoy solving real-world problems using data analysis, machine learning, and modern web technologies.
+</p>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<div class="container">
+
+<h2 class="text-center mb-5">Projects</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4" data-aos="fade-up">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d">
+
+<div class="card-body">
+
+<h5>Stroke Prediction</h5>
+
+<p>Machine learning model predicting stroke risk using healthcare data.</p>
+
+<span class="badge bg-primary">Python</span>
+<span class="badge bg-success">ML</span>
+<span class="badge bg-warning text-dark">Pandas</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+
+<div class="card-body">
+
+<h5>Insurance Fraud Detection</h5>
+
+<p>Detecting fraudulent insurance claims using data analysis techniques.</p>
+
+<span class="badge bg-primary">Python</span>
+<span class="badge bg-info">SQL</span>
+<span class="badge bg-danger">Matplotlib</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6">
+
+<div class="card-body">
+
+<h5>Portfolio Website</h5>
+
+<p>Responsive developer portfolio built with Bootstrap.</p>
+
+<span class="badge bg-dark">HTML</span>
+<span class="badge bg-secondary">CSS</span>
+<span class="badge bg-primary">Bootstrap</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="container">
+
+<h2 class="text-center mb-5">My Skills</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="skill-card">
+<h6>Python</h6>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:85%">85%</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="skill-card">
+<h6>SQL</h6>
+<div class="progress">
+<div class="progress-bar bg-success" style="width:80%">80%</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="skill-card">
+<h6>Machine Learning</h6>
+<div class="progress">
+<div class="progress-bar bg-warning text-dark" style="width:70%">70%</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="skill-card">
+<h6>HTML & CSS</h6>
+<div class="progress">
+<div class="progress-bar bg-info text-dark" style="width:85%">85%</div>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="text-center mb-5">Contact Me</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="contact-box">
+
+<p><i class="bi bi-person"></i> Dhanthuluri Sri Laxmi Sahithya</p>
+<p><i class="bi bi-envelope"></i> dhanthulurisahithya.99@gmail.com</p>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<form>
+
+<input class="form-control mb-3" placeholder="Your Name">
+<input class="form-control mb-3" placeholder="Email">
+<textarea class="form-control mb-3" rows="4" placeholder="Message"></textarea>
+
+<button class="btn btn-primary">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="text-light py-4">
+
+<div class="container text-center">
+
+<p>© 2026 Sahithya Portfolio</p>
+
+<a href="https://github.com/Sahithya0415" class="text-light me-3">
+<i class="bi bi-github fs-4"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/d-sahithya-b35888227/" class="text-light me-3">
+<i class="bi bi-linkedin fs-4"></i>
+</a>
+
+<a href="mailto:dhanthulurisahithya.99@gmail.com" class="text-light">
+<i class="bi bi-envelope fs-4"></i>
+</a>
+
+</div>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+/* typing animation */
+
+const text=["Data Science Graduate","Python Developer","Machine Learning Enthusiast"];
+let i=0,j=0,current="",letter="";
+
+(function type(){
+if(i===text.length){i=0}
+current=text[i];
+letter=current.slice(0,++j);
+document.querySelector(".typing").textContent=letter;
+
+if(letter.length===current.length){
+i++;j=0;setTimeout(type,1500);
+}else{
+setTimeout(type,80);
+}
+})();
+
+/* cursor animation */
+
+const cursor=document.querySelector(".cursor");
+const outline=document.querySelector(".cursor-outline");
+
+let mouseX=0;
+let mouseY=0;
+let outlineX=0;
+let outlineY=0;
+
+document.addEventListener("mousemove",(e)=>{
+mouseX=e.clientX;
+mouseY=e.clientY;
+
+cursor.style.top=mouseY+"px";
+cursor.style.left=mouseX+"px";
+});
+
+function animateCursor(){
+
+outlineX += (mouseX - outlineX) * 0.15;
+outlineY += (mouseY - outlineY) * 0.15;
+
+outline.style.top=outlineY+"px";
+outline.style.left=outlineX+"px";
+
+requestAnimationFrame(animateCursor);
+}
+
+animateCursor();
+
+/* scroll progress */
+
+window.addEventListener("scroll",()=>{
+let scrollTop=document.documentElement.scrollTop;
+let height=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+let scrolled=(scrollTop/height)*100;
+document.getElementById("scroll-bar").style.width=scrolled+"%";
+});
+
+</script>
+
+</body>
+</html>
